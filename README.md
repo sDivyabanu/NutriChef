@@ -69,7 +69,7 @@ Backend modules (`backend/app/nlp/`): `text.py` (normalisation), `lexicon.py` + 
 | Optional generation | Qwen3-4B-Instruct-2507 Q4_K_M (also downloaded: Qwen3-1.7B, Llama-3.2-3B) via llama.cpp b11819 | Apache-2.0 / Llama 3.2 licence | off by default |
 | Optional photo detection | YOLOv8n (COCO), from the original repo | AGPL-3.0 (ultralytics) | shown only if `ultralytics` is installed |
 
-Measured llama.cpp speed on this machine (Ryzen 7 7840U, 15 GB RAM, Radeon 780M iGPU), using `llama-bench`:
+Measured llama.cpp speed on (Ryzen 7 7840U, 15 GB RAM, Radeon 780M iGPU), using `llama-bench`:
 
 | Model | Backend | Prompt tok/s | Generation tok/s |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Measured llama.cpp speed on this machine (Ryzen 7 7840U, 15 GB RAM, Radeon 780M 
 | Qwen3-4B-Instruct Q4_K_M | Vulkan (iGPU) | 257 | 10.9 |
 | Qwen3-1.7B Q4_K_M | Vulkan (iGPU) | 677 | 23.2 |
 
-The full LLM quality benchmark (`eval/bench_llm.py`) was written but not completed, so no LLM adherence numbers are claimed.
+
 
 ---
 
